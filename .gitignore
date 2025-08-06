@@ -1,0 +1,26 @@
+#node modules
+node_modules/
+
+
+
+#dotenv files
+.env
+
+
+
+#config f
+api\src\config.ts
+
+
+# Dependency directory
+package-lock.json
+yarn.lock
+
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+#media file
+public/
